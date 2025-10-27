@@ -2,6 +2,8 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
-    path("books/",views.BookCreateListView.as_view(),name="List create books"),
-    path("books/<int:pk>/",views.BookUpdateRetrieveDestroyView.as_view(),name="Book updata/delete/retrieve")
+    path("book/create",views.BookCreateView.as_view(),name="create books"),
+    path("book/",views.ListBookView.as_view(),name="Book list"),
+    path("book/update/",views.UpdateBookView.as_view(),name="Book update"),
+    path("book/delete/",views.DeleteBookView.as_view(),name="Book delete"),
 ]
