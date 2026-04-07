@@ -1,7 +1,26 @@
+# Core Django
 Django>=4.2.0
 djangorestframework>=3.14.0
-python-decouple>=3.6
-Pillow>=9.0.0
+
+# Database
+psycopg2-binary>=2.9.0  # For PostgreSQL
+# mysqlclient>=2.1.0    # Uncomment for MySQL
+
+# Web server
 gunicorn>=20.1.0
-psycopg2-binary>=2.9.0
 whitenoise>=6.0.0
+
+# Environment variables
+python-decouple>=3.6
+
+# Image handling
+Pillow>=9.0.0
+
+# CORS (if you have a frontend)
+django-cors-headers>=4.0.0
+
+# Authentication (if needed)
+djangorestframework-simplejwt>=5.2.0
+
+# API documentation (optional)
+drf-yasg>=1.21.0
